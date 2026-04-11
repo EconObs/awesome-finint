@@ -26,7 +26,8 @@ This list is to help all of those who are into Cyber Threat Intelligence (CTI), 
    - [Aviation Tracking](#-aviation-tracking) 
 
  - [Markets and Economic Data](#-markets-and-economic-data)
-   - [Economic Data and Statistics](#-economic-data-and-statistics) 
+   - [Economic Data and Statistics](#-economic-data-and-statistics)
+   - [Central Banking and Monetary Authorities](#-central-banking-and-monetary-authorities)
    - [Stock Markets and Commodities](#-stock-markets-and-commodities) 
    - [Cryptocurrency and Blockchain](#-cryptocurrency-and-blockchain) 
 
@@ -172,6 +173,21 @@ This project is a specialized deep dive into Financial Intelligence, building up
   * [IMF Data](https://www.imf.org/en/Data): International Monetary Fund’s primary source for global financial stability reports, exchange rates, and international liquidity data.
   * [FRED (Federal Reserve Economic Data)](https://fred.stlouisfed.org/): A database of over 800,000 economic data time series from 114 sources, essential for tracking US and international financial trends.
   * [UN Comtrade Database](https://comtradeplus.un.org/): Repository of official international trade statistics; vital for detecting Trade-Based Money Laundering (TBML) through price and volume anomalies.
+
+### [↑](#-table-of-contents) Central Banking and Monetary Authorities
+
+*Central Banks provide the authoritative datasets for monetary policy, financial stability reports, and authorized entity registers. They are essential for verifying the legitimacy of financial institutions and accessing macro-financial raw data.*
+
+  * **Global Directories**
+
+      * [BIS - Central Bank Hub](https://www.bis.org/cbanks.htm): A comprehensive directory maintained by the Bank for International Settlements, linking to all central banks worldwide.
+      * [IMF Central Banking Directory](https://www.centralbanking.com/directory): Technical resources and data on monetary policy frameworks.
+
+  * **High-Utility Data Portals**
+
+      * [European Central Bank (ECB) Data Portal](https://data.ecb.europa.eu/): Excellent for API-accessible data on the Eurozone, including exchange rates and banking statistics.
+      * [Federal Reserve Data (FRED)](https://fred.stlouisfed.org/): While already in Economic Data, it remains the gold standard for historical financial time series.
+      * [Banco Central do Brasil - Dados Abertos](https://www.bcb.gov.br/acessoinformacao/dadosabertos): A benchmark for Open Data in FININT, providing APIs for everything from PIX statistics to authorized financial institutions.
 
 ### [↑](#-table-of-contents) Stock Markets and Commodities
 
