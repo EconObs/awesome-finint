@@ -71,6 +71,7 @@ This project is a specialized deep dive into Financial Intelligence, building up
 
   * **Official Registries & Networks**
 
+      * [Kausate](https://kausate.com/): Real-time company data API connected directly to official company registers worldwide, covering register reports, shareholders, beneficial owners, financials and original filings.
       * [OpenCorporates](https://opencorporates.com/registers): The largest open database of companies in the world, linking millions of records to official sources and tracking corporate histories.
       * [European e-Justice Portal (BRIS)](https://e-justice.europa.eu/topics/registers-business-insolvency-land/business-registers-search-company-eu_en): A central search point for business registers across the EU, providing real-time data on over 20 million European companies.
       * [Corporate Registry Directory](https://www.corpsearch.net/): A comprehensive directory providing direct access to over 120 domestic and international business registries.
