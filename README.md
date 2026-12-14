@@ -128,6 +128,7 @@ This project is a specialized deep dive into Financial Intelligence, building up
 
   * [LittleSis](https://littlesis.org/): A free database detailing the connections between powerful people and organizations. Excellent for mapping "crony capitalism."
   * [PIPL](https://pipl.com/): A leading identity resolution engine to find contact information and social profiles of financial targets.
+  * [UserSearch](https://usersearch.com/)  - Professional username, email and phone research across public and premium data in one platform. Some username searches need no account; full access requires an approved professional account (18+), and premium data is paid.
 
 ### [↑](#-table-of-contents) PEP and Sanction Checklists
 
