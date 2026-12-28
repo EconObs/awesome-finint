@@ -205,6 +205,7 @@ This project is a specialized deep dive into Financial Intelligence, building up
 
   * [Blockchain.com Explorer](https://www.blockchain.com/explorer): One of the most used explorers for Bitcoin, Ethereum, and Bitcoin Cash transactions.
   * [Etherscan](https://etherscan.io/): The definitive tool for investigating the Ethereum ecosystem, including Smart Contracts, ERC-20 tokens, and NFT ownership.
+  * [Open Blockchain AML Data](https://github.com/randomfish-svg/Open-Blockchain-AML-Data) - SQLite snapshots for offline address lookups across Bitcoin, Ethereum, TRON and other networks.
   * [Whale Alert](https://whale-alert.io/): Tracks and reports large transactions as they happen, often signaling major market shifts or the movement of hacked funds.
   * [WalletExplorer](https://www.walletexplorer.com/): A specialized Bitcoin block explorer that attempts to cluster addresses belonging to the same entity (e.g., exchanges, mixers, or marketplaces).
   * [Chainabuse](https://www.chainabuse.com/): A community-led platform to report and search for crypto scams, malicious addresses, and fraudulent schemes.
